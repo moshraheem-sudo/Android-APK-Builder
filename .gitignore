@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts & binaries (distributed via GitHub Releases)
+dist/
+build/pyinstaller_work/
+build/*.spec
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
